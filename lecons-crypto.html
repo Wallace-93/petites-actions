@@ -231,11 +231,11 @@ script:[
 "Ce que Bitcoin a vraiment prouvé est plus modeste, mais plus solide : <strong>un registre partagé peut fonctionner sans chef pendant plus de 15 ans.</strong> C'est cette preuve technique, plus que le prix, qui explique pourquoi il intéresse encore."
 ],
 quiz:[
-{q:"Quel problème technique Bitcoin voulait-il régler ?",opts:["Le blanchiment d'argent","Empêcher de dépenser 2 fois le même argent numérique, sans intermédiaire","La lenteur des virements","L'inflation"],correct:1,
+{q:"Quel problème technique Bitcoin voulait-il régler ?",opts:["Protéger l'épargne contre la hausse des prix","Rendre les paiements impossibles à suivre pour les États","Rendre les virements entre pays instantanés et gratuits","Empêcher de dépenser 2 fois le même argent numérique"],correct:3,
 explain:"Un fichier se copie à l'infini. Sans banque pour tenir le compte, il fallait une autre solution."},
-{q:"Comment Bitcoin règle-t-il ce problème ?",opts:["Avec un code secret plus fort","En faisant tenir le registre par des milliers d'ordinateurs qui se vérifient","Avec une autorité internationale","En limitant le nombre d'opérations"],correct:1,
+{q:"Comment Bitcoin règle-t-il ce problème ?",opts:["Avec des milliers d'ordinateurs qui tiennent le même registre","Avec une autorité mondiale qui valide chaque paiement","En limitant le nombre de paiements possibles par jour","Avec un code secret que personne ne peut casser"],correct:0,
 explain:"C'est le principe du registre partagé, et Bitcoin a prouvé qu'il marche depuis plus de 15 ans."},
-{q:"Bitcoin est-il devenu la monnaie qu'il voulait être ?",opts:["Oui, il remplace largement les monnaies","Non : on l'utilise peu pour payer et son prix bouge énormément","Oui, dans les pays émergents","Il ne voulait pas être une monnaie"],correct:1,
+{q:"Bitcoin est-il devenu la monnaie qu'il voulait être ?",opts:["Oui, depuis que beaucoup de grandes enseignes l'acceptent en caisse","Oui : il remplace déjà largement les monnaies","Oui, dans la plupart des pays émergents","Non : on l'utilise peu pour payer et son prix bouge trop"],correct:3,
 explain:"Sa vraie réussite est technique : un registre partagé peut fonctionner sans chef."}
 ],
 action:"Cherche le texte de départ de Bitcoin, gratuit en ligne, et lis seulement son résumé d'introduction : 2 paragraphes. Comprendre le but d'origine change la façon dont on lit tout le reste."
@@ -251,11 +251,11 @@ script:[
 "Ensuite, <strong>la blockchain ne garantit pas que ce qu'on y écrit est vrai.</strong> Elle garantit seulement que ça n'a pas été modifié après coup. Si on y écrit une fausse information, elle reste fausse, et plus personne ne pourra la corriger."
 ],
 quiz:[
-{q:"Pourquoi est-il difficile de modifier une vieille opération ?",opts:["Elle est codée","Il faudrait refaire tous les blocs suivants sur la majorité des ordinateurs","Elle est effacée après 1 an","Seule la banque peut le faire"],correct:1,
+{q:"Pourquoi est-il difficile de modifier une vieille opération ?",opts:["Parce que les vieilles opérations sont archivées hors ligne","Il faudrait refaire tous les blocs suivants, partout","Parce que chaque opération est protégée par un mot de passe","Parce qu'il faut l'accord écrit du créateur du réseau"],correct:1,
 explain:"Les blocs sont attachés entre eux par leur empreinte. C'est ce qui protège le système."},
-{q:"La blockchain est-elle anonyme ?",opts:["Oui, complètement","Non : les opérations sont publiques et on peut les suivre","Oui, sauf pour la police","Ça dépend du réseau"],correct:1,
+{q:"La blockchain est-elle anonyme ?",opts:["Oui, tant qu'on n'utilise pas de plateforme pour acheter","Non : les opérations sont publiques et suivables","Oui, sauf pour la police avec un mandat","Oui, complètement, personne ne peut rien voir"],correct:1,
 explain:"Seul le nom derrière une adresse n'est pas écrit, et des entreprises ont pour métier de le retrouver."},
-{q:"Que garantit vraiment une blockchain ?",opts:["Que ce qui est écrit est vrai","Que ce qui est écrit n'a pas été modifié après coup","Que les placements rapportent","Qu'il n'y a pas de fraude"],correct:1,
+{q:"Que garantit vraiment une blockchain ?",opts:["Qu'aucune fraude n'est possible sur les projets qui l'utilisent","Que ce qui est écrit est vrai","Que les projets qui l'utilisent sont sérieux","Que ce qui est écrit n'a pas été modifié après coup"],correct:3,
 explain:"Une fausse information écrite reste fausse, et devient impossible à corriger."}
 ],
 action:"Ouvre un explorateur de blockchain public (un site qui affiche les opérations en direct) et regarde ce qui passe sur un réseau. Tu verras des montants, des adresses et des heures. Voir par toi-même que tout est public vaut mieux que n'importe quelle explication."
@@ -272,11 +272,11 @@ script:[
 "<u>Si quelqu'un te présente le prochain halving comme une occasion à saisir, il te vend quelque chose.</u> Et c'est vrai pour tout le secteur."
 ],
 quiz:[
-{q:"Tous les combien a lieu le halving ?",opts:["Chaque année","Environ tous les 4 ans","Tous les 10 ans","À des dates qui changent"],correct:1,
+{q:"Tous les combien a lieu le halving ?",opts:["Quand le prix double","Chaque année","Environ tous les 4 ans","Environ tous les 10 ans"],correct:2,
 explain:"Tous les 210 000 blocs, la récompense des machines est divisée par 2, jusqu'à l'arrêt de la création vers 2140."},
-{q:"Qu'est-ce qui différencie Bitcoin de l'or sur la création de nouvelles unités ?",opts:["Il s'extrait plus vite","Une hausse du prix n'accélère pas la création de bitcoins","Il n'a pas de limite","Un comité décide de sa création"],correct:1,
+{q:"Qu'est-ce qui différencie Bitcoin de l'or sur la création de nouvelles unités ?",opts:["Une hausse du prix n'accélère pas la création de bitcoins","On peut en créer plus vite quand la demande et le prix montent","Sa quantité totale n'a aucune limite","Un comité décide chaque année combien en créer"],correct:0,
 explain:"Avec l'or, une hausse rend de nouvelles mines rentables, ce qui freine la hausse. Ça n'existe pas avec Bitcoin."},
-{q:"Le halving annonce-t-il une hausse du prix ?",opts:["Oui, ça a toujours été le cas","Non : trop peu de cas, date connue d'avance, et arriver en même temps ne veut pas dire causer","Oui, avec 6 mois de retard","Seulement quand le marché monte"],correct:1,
+{q:"Le halving annonce-t-il une hausse du prix ?",opts:["Non : trop peu de cas, et arriver en même temps ne veut pas dire causer","Oui, ça a toujours été le cas jusqu'ici","Oui, car l'offre baisse alors que la demande ne bouge pas","Oui, mais avec 6 mois de retard environ"],correct:0,
 explain:"C'est un fait technique qui décrit la création des bitcoins, pas une prédiction de prix."}
 ],
 action:"Cherche la date du dernier halving et la récompense actuelle par bloc. Ces 2 informations sont publiques et vérifiables, contrairement aux prédictions de prix qui les accompagnent souvent."
@@ -294,11 +294,11 @@ script:[
 "Ce désaccord est un fait à connaître, pas un débat à trancher. Personne ne devrait te le présenter autrement."
 ],
 quiz:[
-{q:"Sur quel critère le classement entre les 3 est-il clair ?",opts:["La stabilité","La rareté","La durée","L'acceptation"],correct:1,
+{q:"Sur quel critère le classement entre les 3 est-il clair ?",opts:["L'acceptation","La stabilité","La rareté","La durée"],correct:2,
 explain:"Et c'est le seul. Sur tous les autres, chacun a ses forces et ses faiblesses."},
-{q:"Pourquoi Bitcoin ne peut-il pas servir à fixer les prix ?",opts:["Il se divise trop","Son prix bouge tellement qu'il peut perdre 2/3 de sa valeur en 1 an","Il n'est pas accepté","Il est trop récent"],correct:1,
+{q:"Pourquoi Bitcoin ne peut-il pas servir à fixer les prix ?",opts:["Aucun commerçant n'a le droit de l'accepter en France","Il est trop récent pour avoir une vraie valeur","On ne peut pas le diviser en petites sommes","Son prix bouge trop, il peut perdre 2/3 en 1 an"],correct:3,
 explain:"Servir à fixer les prix est l'un des 3 rôles d'une monnaie, et ça demande une certaine stabilité."},
-{q:"Quel est le point faible de l'or depuis toujours ?",opts:["Sa rareté","Il est difficile à transporter","Il est difficile à vérifier","Il ne dure pas"],correct:1,
+{q:"Quel est le point faible de l'or depuis toujours ?",opts:["Sa valeur n'a jamais été reconnue","Il devient de moins en moins rare","Il s'abîme avec le temps","Il est difficile à transporter"],correct:3,
 explain:"C'est pour ça que les billets, au départ de simples reçus pour de l'or déposé, se sont imposés."}
 ],
 action:"Reprends le tableau de critères que tu avais rempli dans la formation sur la monnaie et ajoute une ligne : la stabilité. Le classement change sûrement, et c'est justement l'intérêt de l'exercice."
@@ -314,11 +314,11 @@ script:[
 "Un piège qui attrape beaucoup de débutants : <strong>quand tout le monde s'emballe, ce sont les projets les plus fragiles qui montent le plus</strong>, ce qui donne l'impression qu'ils sont les meilleurs. C'est mécanique : ils sont plus petits, donc plus faciles à faire bouger. Et c'est pareil dans l'autre sens, à la baisse."
 ],
 quiz:[
-{q:"Quelle est la grande différence entre Bitcoin et Ethereum ?",opts:["Leur prix","Bitcoin sert à envoyer de la valeur, Ethereum à faire tourner des programmes","Leur pays d'origine","Leur niveau de sécurité"],correct:1,
+{q:"Quelle est la grande différence entre Bitcoin et Ethereum ?",opts:["Bitcoin est public, Ethereum appartient à une entreprise","Bitcoin envoie de la valeur, Ethereum fait tourner des programmes","Bitcoin est réservé aux pros, Ethereum aux particuliers","Ethereum est plus sûr parce qu'il est plus récent"],correct:1,
 explain:"Ce sont 2 buts différents, donc 2 risques différents."},
-{q:"Quelle question poser en 1er face à un projet crypto ?",opts:["Combien peut-il monter ?","Qui l'utilise vraiment, et pour quoi faire ?","Qui en fait la pub ?","Combien vaut-il au total ?"],correct:1,
+{q:"Quelle question poser en 1er face à un projet crypto ?",opts:["Qui l'utilise vraiment, et pour quoi ?","Combien vaut-il au total ?","Combien peut-il encore monter cette année ?","Quelles célébrités en parlent ?"],correct:0,
 explain:"Des usages qu'on peut vérifier, pas un nombre d'abonnés sur les réseaux."},
-{q:"Pourquoi les projets fragiles montent-ils le plus quand tout le monde s'emballe ?",opts:["Ils sont mieux faits","Ils sont plus petits, donc plus faciles à faire bouger","Des institutions les soutiennent","Il y en a moins"],correct:1,
+{q:"Pourquoi les projets fragiles montent-ils le plus quand tout le monde s'emballe ?",opts:["Ils sont plus petits, donc plus faciles à faire bouger","De grandes banques les achètent en secret","Ils sont plus rares que Bitcoin","Ils ont une technologie plus récente et plus rapide que Bitcoin"],correct:0,
 explain:"C'est pareil à la baisse, et souvent beaucoup plus brutal."}
 ],
 action:"Choisis un projet crypto dont on t'a parlé récemment et pose-lui les 4 questions. Si tu ne trouves pas de réponse claire aux 4, tu as ta réponse. Elle t'aura coûté 15 minutes au lieu de plusieurs centaines d'euros."
@@ -334,11 +334,11 @@ script:[
 "Mais il faut être clair sur ce que ça protège : <u>un agrément encadre la façon dont la plateforme fonctionne. Il ne garantit ni la valeur de tes cryptos, ni que tu ne perdras rien.</u> Il n'existe rien de comparable à la garantie des dépôts des banques pour les cryptos."
 ],
 quiz:[
-{q:"Quand tes cryptos restent sur une plateforme centralisée, que possèdes-tu vraiment ?",opts:["Les cryptos elles-mêmes","Une dette de la plateforme envers toi","Un titre de propriété officiel","Un contrat d'assurance"],correct:1,
+{q:"Quand tes cryptos restent sur une plateforme centralisée, que possèdes-tu vraiment ?",opts:["Un titre de propriété reconnu par l'État","Les cryptos elles-mêmes, à ton nom","Une dette de la plateforme envers toi","Des parts de la plateforme"],correct:2,
 explain:"C'est le sens de « pas tes clés, pas tes cryptos ». Plusieurs faillites l'ont prouvé."},
-{q:"Quel risque prends-tu sur une plateforme décentralisée ?",opts:["La faillite de la plateforme","Tous les risques techniques, sans recours possible","Plus d'impôts","Aucun risque particulier"],correct:1,
+{q:"Quel risque prends-tu sur une plateforme décentralisée ?",opts:["Surtout le risque de faillite de l'entreprise qui gère le site","Tous les risques techniques, sans recours possible","Aucun, puisque personne ne garde tes cryptos","Surtout un impôt plus lourd"],correct:1,
 explain:"Une erreur d'adresse est définitive et personne ne répondra, puisqu'il n'y a personne."},
-{q:"Que garantit l'agrément d'une plateforme ?",opts:["La valeur des cryptos","Un cadre pour son fonctionnement, sans garantie contre les pertes","Le remboursement en cas de faillite","Un gain minimum"],correct:1,
+{q:"Que garantit l'agrément d'une plateforme ?",opts:["Un niveau minimum de gain","Le remboursement de tes cryptos si la plateforme fait faillite","La valeur des cryptos achetées chez elle","Un cadre de fonctionnement, sans garantie contre les pertes"],correct:3,
 explain:"Il n'existe rien de comparable à la garantie des dépôts des banques pour les cryptos."}
 ],
 action:"Si tu utilises une plateforme, vérifie ce soir si elle est enregistrée ou agréée en France. L'information est publique et se trouve en quelques minutes. Si elle ne l'est pas, prends-le au sérieux."
@@ -354,11 +354,11 @@ script:[
 "Un usage à connaître, et une mise en garde. Certaines plateformes proposent de te verser des intérêts si tu leur confies tes stablecoins. <u>Un rendement a toujours une source : un prêt, un risque que quelqu'un ne paie pas, ou une stratégie</u> qu'on doit pouvoir nommer. Si personne ne peut t'expliquer d'où vient ce rendement en 2 phrases, ce qu'on ne te dit pas, c'est justement le risque."
 ],
 quiz:[
-{q:"Quelle famille de stablecoin n'a aucune réserve ?",opts:["Ceux garantis par de l'argent en banque","Les stablecoins algorithmiques","Ceux garantis par d'autres cryptos","Toutes ont des réserves"],correct:1,
+{q:"Quelle famille de stablecoin n'a aucune réserve ?",opts:["Ceux garantis par de l'or","Ceux garantis par de l'argent en banque","Les stablecoins algorithmiques","Ceux garantis par d'autres cryptos"],correct:2,
 explain:"Cette famille a causé l'un des pires effondrements du secteur en 2022."},
-{q:"De quoi dépend la solidité d'un stablecoin garanti par des réserves ?",opts:["De sa valeur totale","De la qualité réelle des réserves et du sérieux de leur vérification","Du nombre d'utilisateurs","De la plateforme où on l'échange"],correct:1,
+{q:"De quoi dépend la solidité d'un stablecoin garanti par des réserves ?",opts:["De sa valeur totale sur le marché","De la qualité des réserves et de leur vérification","De la plateforme où on l'achète","Du nombre de personnes qui l'utilisent chaque jour"],correct:1,
 explain:"Ce point a déjà été sérieusement contesté, et c'est toujours le critère principal."},
-{q:"Que penser d'intérêts proposés sur des stablecoins ?",opts:["C'est un revenu sans risque","Ils viennent toujours de quelque part : prêt, risque ou stratégie à identifier","MiCA les garantit","C'est comme un livret bancaire"],correct:1,
+{q:"Que penser d'intérêts proposés sur des stablecoins ?",opts:["Ils sont garantis par la loi européenne MiCA","C'est comme un livret, avec un meilleur taux","C'est un revenu sans risque, puisque le prix du stablecoin ne bouge pas","Ils viennent forcément de quelque part : prêt, risque ou stratégie"],correct:3,
 explain:"Si personne ne peut expliquer d'où vient ce rendement en 2 phrases, ce qui manque, c'est le risque."}
 ],
 action:"Si tu as ou penses avoir un stablecoin, cherche pendant 10 minutes qui le crée, quelles réserves il annonce, et qui les vérifie. Ces informations doivent être publiques. Si tu ne les trouves pas, c'est déjà une réponse."
@@ -375,11 +375,11 @@ script:[
 "S'il ne fallait retenir qu'une règle de cette leçon, valable pour tout placement instable : <strong>ne mets jamais une somme dont la perte changerait quelque chose à ta vie.</strong> Ce n'est pas une phrase d'avocat. C'est ce qui fait la différence entre un investisseur et un joueur."
 ],
 quiz:[
-{q:"Que faut-il avoir fait avant de penser aux cryptos ?",opts:["Suivre une formation diplômante","Plus de découvert, épargne de secours, plus de dettes chères, épargne à long terme","Gagner plus de 3 000 € par mois","Rien de spécial"],correct:1,
+{q:"Que faut-il avoir fait avant de penser aux cryptos ?",opts:["Avoir déjà un compte-titres bien rempli","Gagner plus de 3 000 € par mois depuis un an","Plus de découvert, une épargne de secours, plus de dettes chères","Avoir suivi une formation diplômante en finance"],correct:2,
 explain:"C'est le placement le plus instable accessible à tous : il ne peut pas passer avant les bases."},
-{q:"Quelle est la bonne question à se poser sur le montant ?",opts:["Combien puis-je espérer gagner ?","Puis-je tout perdre sans que ça change ma vie ?","Combien les autres y mettent-ils ?","Quel est le minimum pour acheter ?"],correct:1,
+{q:"Quelle est la bonne question à se poser sur le montant ?",opts:["Quel est le minimum pour acheter ?","Combien puis-je espérer gagner en un an, au minimum ?","Puis-je tout perdre sans que ça change ma vie ?","Combien les autres y mettent-ils ?"],correct:2,
 explain:"Pas « serais-je déçu ? », mais : est-ce que ça changerait quelque chose à mon logement ou à mes projets ?"},
-{q:"Que veut dire le fait de ne pas pouvoir expliquer un placement en 2 minutes ?",opts:["Qu'il est trop technique","Que le problème n'est pas le prix mais la compréhension","Qu'il faut demander à un conseiller","Que c'est une arnaque"],correct:1,
+{q:"Que veut dire le fait de ne pas pouvoir expliquer un placement en 2 minutes ?",opts:["Que le problème n'est pas le prix mais la compréhension","Qu'il faut demander à un conseiller","Que c'est forcément une arnaque","Qu'il est trop technique pour les débutants, il faut attendre"],correct:0,
 explain:"C'est la règle de NiouDem : n'achète jamais ce que tu ne peux pas expliquer à quelqu'un d'autre."}
 ],
 action:"Réponds par écrit aux 5 questions, honnêtement. Si une réponse est non, note laquelle : c'est ton prochain chantier, et il passe avant tout achat."
@@ -396,11 +396,11 @@ script:[
 "Retiens l'essentiel : <u>acheter régulièrement ne rend pas le placement moins risqué. Ça réduit le risque qui vient de tes propres réactions.</u> Sur quelque chose qui peut perdre 80 %, cette différence est capitale."
 ],
 quiz:[
-{q:"Pourquoi l'effet de lissage est-il plus fort quand le prix bouge beaucoup ?",opts:["Les frais sont plus bas","Parce que les écarts de prix entre 2 achats sont bien plus grands","Parce que le marché est ouvert jour et nuit","Ce n'est pas le cas"],correct:1,
+{q:"Pourquoi l'effet de lissage est-il plus fort quand le prix bouge beaucoup ?",opts:["Parce que les frais sont plus bas quand ça bouge","Les écarts de prix entre 2 achats sont bien plus grands","Parce que les plateformes donnent un bonus","Parce que le marché est ouvert jour et nuit"],correct:1,
 explain:"Avec la même somme, un prix bas t'en fait acheter plus. C'est du calcul, pas de la magie."},
-{q:"Que réduit vraiment le fait d'acheter régulièrement ?",opts:["Le risque du placement","Le risque qui vient de tes propres réactions","Les frais","Les impôts"],correct:1,
+{q:"Que réduit vraiment le fait d'acheter régulièrement ?",opts:["Les impôts dus sur les gains","Les frais payés sur chaque achat","Le risque du placement lui-même, quand le prix chute","Le risque qui vient de tes propres réactions"],correct:3,
 explain:"Sur quelque chose qui peut perdre 80 %, cette différence est capitale, et on la passe souvent sous silence."},
-{q:"Que faut-il écrire avant de programmer des achats réguliers ?",opts:["Un prix à atteindre","Quand vendre : dans combien de temps, à quelles conditions, par quelles parts","La liste des cryptos à surveiller","Un budget pub"],correct:1,
+{q:"Que faut-il écrire avant de programmer des achats réguliers ?",opts:["La liste des cryptos à surveiller chaque jour","Le prix à partir duquel on achète plus","Quand vendre, et à quelles conditions","Le gain qu'on vise à la fin de l'année"],correct:2,
 explain:"Sans règle pour vendre, on accumule sans fin quelque chose qu'on ne revendra jamais."}
 ],
 action:"Si tu as déjà des cryptos, écris ce soir en 3 lignes quand tu vendras : dans combien de temps, dans quelles conditions, et par quelles parts. Presque personne ne se pose la question avant d'acheter."
@@ -417,11 +417,11 @@ script:[
 "Enfin, si tu es victime : <strong>signale-le, même si tu penses ne rien récupérer.</strong> Il existe des sites officiels pour ça. La honte est souvent la 1re réaction des victimes, et c'est justement ce qui protège les arnaqueurs."
 ],
 quiz:[
-{q:"Quel est le signe le plus fiable d'une arnaque ?",opts:["Un site mal traduit","L'urgence, qui ne sert qu'à t'empêcher de vérifier","Un gain modeste","Une plateforme étrangère"],correct:1,
+{q:"Quel est le signe le plus fiable d'une arnaque ?",opts:["Un site avec des fautes d'orthographe","Un gain promis juste un peu au-dessus de ce que fait le marché","L'urgence, qui sert à t'empêcher de vérifier","Une plateforme basée à l'étranger"],correct:2,
 explain:"Aucun projet sérieux n'a besoin de te presser. C'est le signe le plus constant, dans tous les domaines."},
-{q:"Que veut dire une demande de paiement pour débloquer un retrait ?",opts:["Une taxe normale","Une arnaque, sans exception","Un problème technique passager","Une obligation légale"],correct:1,
+{q:"Que veut dire une demande de paiement pour débloquer un retrait ?",opts:["Une arnaque, sans exception","Un problème technique passager","Une vérification d'identité obligatoire","Une taxe normale dans certains pays"],correct:0,
 explain:"Aucune plateforme honnête ne demande de payer pour te rendre ton argent."},
-{q:"Quelle vérification gratuite existe en France ?",opts:["Un contrôle par ta banque","La liste noire de l'AMF","Un contrôle des impôts","Aucune"],correct:1,
+{q:"Quelle vérification gratuite existe en France ?",opts:["Les avis clients sur les stores","Un contrôle gratuit par ta banque","Le site des impôts","La liste noire de l'AMF"],correct:3,
 explain:"Elle est publique, gratuite, et se consulte en quelques minutes avant tout versement."}
 ],
 action:"Va voir la liste noire de l'AMF et parcours-la pendant 5 minutes. Regarde le genre de noms qu'on y trouve : sérieux, rassurants, professionnels. C'est justement ce qui rend ces arnaques efficaces."
@@ -439,11 +439,11 @@ script:[
 "C'est un vrai problème, sans solution unique. C'est une bonne raison de garder les choses simples."
 ],
 quiz:[
-{q:"Que contient vraiment un portefeuille crypto ?",opts:["Les cryptos elles-mêmes","La clé qui permet de déplacer des cryptos inscrites sur la blockchain","Un solde bancaire","Un certificat de propriété"],correct:1,
+{q:"Que contient vraiment un portefeuille crypto ?",opts:["Un solde garanti par une banque partenaire","Un certificat de propriété officiel","Les cryptos elles-mêmes, stockées dans l'appli","La clé qui permet de déplacer tes cryptos"],correct:3,
 explain:"Les cryptos ne sont rangées nulle part : ce que tu as, c'est le droit de les déplacer."},
-{q:"Comment garder une phrase de récupération ?",opts:["Dans un gestionnaire de mots de passe","Sur papier ou sur métal, en plusieurs copies à des endroits différents","En photo dans un album privé","Dans un e-mail envoyé à soi-même"],correct:1,
+{q:"Comment garder une phrase de récupération ?",opts:["En photo dans un album privé du téléphone","Sur papier ou métal, en plusieurs copies","Dans un e-mail envoyé à soi-même","Dans un gestionnaire de mots de passe"],correct:1,
 explain:"Jamais sur un appareil. Et plusieurs copies, car un incendie détruit une copie unique."},
-{q:"Que demande un vrai service client ?",opts:["La phrase de récupération pour vérifier","Jamais la phrase de récupération, en aucun cas","Seulement la clé privée","Seulement les 12 premiers mots"],correct:1,
+{q:"Que demande un vrai service client ?",opts:["Jamais la phrase de récupération","Seulement la clé privée","Seulement les 12 premiers mots","La phrase de récupération, pour vérifier"],correct:0,
 explain:"Toute demande de ce genre est une arnaque, sans exception."}
 ],
 action:"Si tu as des cryptos, vérifie ce soir où se trouve ta phrase de récupération et sous quelle forme. Si elle est sur un appareil, recopie-la sur papier et efface la version numérique. Ce seul geste évite la plupart des pertes."
@@ -460,11 +460,11 @@ script:[
 "Retiens l'ordre d'importance : <strong>c'est la qualité de ta sauvegarde qui fait ta sécurité, pas le prix de l'appareil.</strong>"
 ],
 quiz:[
-{q:"Quelle solution est la plus sûre ?",opts:["La plateforme","Le portefeuille physique, dont la clé ne sort jamais du boîtier","Le portefeuille en ligne","Un fichier protégé par mot de passe"],correct:1,
+{q:"Quelle solution est la plus sûre ?",opts:["Un fichier protégé par un mot de passe fort","Le portefeuille physique, dont la clé reste dans le boîtier","Le portefeuille dans une appli de téléphone","La plateforme, qui a une grande équipe de sécurité"],correct:1,
 explain:"Les opérations sont validées dans le boîtier, hors d'internet, ce qui bloque les virus."},
-{q:"Pourquoi ne jamais acheter un portefeuille physique d'occasion ?",opts:["La garantie ne marche plus","Il peut contenir une phrase que quelqu'un d'autre connaît","Les mises à jour sont bloquées","Le prix est le même"],correct:1,
+{q:"Pourquoi ne jamais acheter un portefeuille physique d'occasion ?",opts:["Les mises à jour de sécurité y sont bloquées","La garantie du fabricant ne marche plus","Quelqu'un d'autre peut connaître sa phrase","Il ne gère plus les nouvelles cryptos"],correct:2,
 explain:"Un appareil neuf ne doit jamais arriver avec une phrase déjà écrite. Si c'est le cas, il est piégé."},
-{q:"Qu'est-ce qui fait vraiment ta sécurité ?",opts:["Le prix de l'appareil","La qualité de ta sauvegarde","La marque de l'appareil","Le nombre de portefeuilles"],correct:1,
+{q:"Qu'est-ce qui fait vraiment ta sécurité ?",opts:["La marque de l'appareil","La qualité de ta sauvegarde","Le nombre de portefeuilles","Le prix de l'appareil que tu achètes"],correct:1,
 explain:"Un boîtier en bon état sans sauvegarde ne protège de rien en cas de vol ou d'oubli du code."}
 ],
 action:"Fais la liste de ce que tu as et où : plateforme, application, boîtier. Puis pose-toi une question simple : si on me volait mon téléphone ce soir, qu'est-ce que je perdrais ? La réponse te dit quoi changer en premier."
@@ -481,11 +481,11 @@ script:[
 "2 erreurs courantes pour finir. <strong>Ne range jamais la phrase et l'appareil au même endroit</strong> : un cambriolage emporterait les 2. Et <strong>n'écris nulle part à quoi sert ce papier</strong> : une liste de mots sans explication ne dit rien à quelqu'un qui tomberait dessus par hasard."
 ],
 quiz:[
-{q:"Que faire si une phrase de récupération est déjà dans la boîte ?",opts:["L'utiliser telle quelle","Ne pas utiliser l'appareil : il est piégé","La changer plus tard","Demander au vendeur si c'est normal"],correct:1,
+{q:"Que faire si une phrase de récupération est déjà dans la boîte ?",opts:["Ne pas utiliser l'appareil : il est piégé","Demander au vendeur si c'est normal","L'utiliser, c'est fait pour gagner du temps","La garder et en créer une autre plus tard"],correct:0,
 explain:"Un appareil neuf crée toujours la phrase lui-même, devant toi, à la 1re utilisation."},
-{q:"Comment trouver le logiciel officiel ?",opts:["Par un lien reçu par message","En tapant toi-même l'adresse du fabricant","Par une pub dans un moteur de recherche","Sur un site de téléchargement non officiel"],correct:1,
+{q:"Comment trouver le logiciel officiel ?",opts:["Par le lien reçu dans un message","Par la première pub d'un moteur de recherche","Sur un site de téléchargement connu","En tapant toi-même l'adresse du fabricant"],correct:3,
 explain:"Les faux sites qui imitent les fabricants sont une arnaque courante et efficace."},
-{q:"Pourquoi tester une restauration avant d'envoyer une grosse somme ?",opts:["Pour vérifier la batterie","Parce qu'une sauvegarde jamais testée n'est pas une sauvegarde","Pour activer la garantie","Pour payer moins de frais"],correct:1,
+{q:"Pourquoi tester une restauration avant d'envoyer une grosse somme ?",opts:["Pour vérifier que la batterie tient","Pour activer la garantie du fabricant","Une sauvegarde jamais testée n'est pas une sauvegarde","Pour payer moins de frais sur le tout premier envoi de cryptos"],correct:2,
 explain:"Une erreur de recopie ne se découvre que le jour où on en a besoin, c'est-à-dire trop tard."}
 ],
 action:"Si tu as déjà un portefeuille physique, teste ta sauvegarde ce soir : vérifie que tu peux relire tous les mots, dans l'ordre, sans hésiter. Si tu n'en as pas, ne l'achète pas avant d'avoir fini ce module."
@@ -502,11 +502,11 @@ script:[
 "Pour résumer : <strong>avec les cryptos, il n'y a ni service client, ni annulation, ni recours.</strong> Sans filet de sécurité, il faut être bien plus rigoureux qu'ailleurs. C'est une bonne raison de limiter les sommes en jeu."
 ],
 quiz:[
-{q:"Où vérifier l'adresse d'envoi ?",opts:["Seulement sur l'ordinateur","Sur l'écran du boîtier : les 1ers et les derniers caractères","Dans le copier-coller","Dans l'e-mail de confirmation"],correct:1,
+{q:"Où vérifier l'adresse d'envoi ?",opts:["Sur l'écran du boîtier, début et fin de l'adresse","Dans l'e-mail de confirmation envoyé par la plateforme d'achat","Dans le copier-coller, qui ne se trompe jamais","Sur l'écran de l'ordinateur, c'est suffisant"],correct:0,
 explain:"Certains virus remplacent l'adresse copiée. L'écran du boîtier est la seule source fiable."},
-{q:"Pourquoi éviter la double vérification par SMS ?",opts:["Elle est payante","Voler un numéro de téléphone est une méthode connue des pirates","Elle est plus lente","Elle ne marche pas partout"],correct:1,
+{q:"Pourquoi éviter la double vérification par SMS ?",opts:["Elle est trop lente pour les achats rapides","Elle ne marche pas quand on est à l'étranger","Elle est payante sur la plupart des plateformes","Voler un numéro de téléphone est une méthode courante"],correct:3,
 explain:"Une application de vérification est bien plus sûre, et tout aussi simple."},
-{q:"Que penser d'un message privé qui te propose de l'aide technique ?",opts:["C'est de l'entraide","Presque toujours une tentative d'arnaque","Ça dépend de la personne","C'est le service client officiel"],correct:1,
+{q:"Que penser d'un message privé qui te propose de l'aide technique ?",opts:["Le service client qui te contacte","Presque toujours une tentative d'arnaque","De l'entraide, fréquente dans les groupes crypto","Ça dépend du profil de la personne"],correct:1,
 explain:"Aucun vrai service client ne te contacte en privé après une question publique."}
 ],
 action:"Vérifie ce soir 2 choses : que ta double vérification passe par une application et pas par SMS, et que tu utilises une adresse e-mail réservée à ça. Ces 2 réglages prennent 10 minutes et ferment les portes que les pirates utilisent le plus."
@@ -523,11 +523,11 @@ script:[
 "Retiens l'ordre des priorités : <strong>déclarer tes comptes à l'étranger est plus urgent que de chercher à payer moins sur tes gains.</strong> Et vérifie les chiffres cités ici chaque année, après le vote du budget de l'État."
 ],
 quiz:[
-{q:"Quand un gain en crypto devient-il imposable ?",opts:["À chaque échange entre cryptos","Quand tu repasses en euros ou que tu paies un achat en cryptos","Le 31 décembre de chaque année","Dès l'achat"],correct:1,
+{q:"Quand un gain en crypto devient-il imposable ?",opts:["À chaque échange d'une crypto contre une autre","Quand tu repasses en euros ou paies un achat en crypto","Le 31 décembre, sur la hausse de toute l'année","Dès l'achat, sur le montant investi"],correct:1,
 explain:"Les échanges crypto contre crypto ne sont pas imposés. C'est la sortie qui déclenche l'impôt."},
-{q:"Quel oubli est le plus puni ?",opts:["Oublier un petit gain","Ne pas déclarer un compte ouvert à l'étranger","Ne pas avoir les preuves d'achat","Payer en retard"],correct:1,
+{q:"Quel oubli est le plus puni ?",opts:["Ne pas déclarer un compte ouvert à l'étranger","Oublier un petit gain dans sa déclaration","Payer avec quelques jours de retard","Perdre ses preuves d'achat et ses relevés de la plateforme"],correct:0,
 explain:"L'amende est fixe par compte, quel que soit le montant : un compte vide coûte autant qu'un compte plein."},
-{q:"Pourquoi noter chaque opération au fur et à mesure ?",opts:["C'est une simple formalité","Parce que le calcul demande la valeur totale de tes cryptos à chaque vente","Pour avoir un taux réduit","Pour ne pas faire de déclaration"],correct:1,
+{q:"Pourquoi noter chaque opération au fur et à mesure ?",opts:["Pour avoir droit à un taux d'impôt réduit","Le calcul demande la valeur de tes cryptos à chaque vente","Pour éviter d'avoir à faire une déclaration","C'est une simple formalité sans conséquence"],correct:1,
 explain:"Tout reconstituer des années après est très lourd, et parfois impossible si une plateforme a fermé."}
 ],
 action:"Fais ce soir la liste de toutes les plateformes où tu as un compte, et repère celles qui sont basées hors de France. Ce sont elles qu'il faudra mettre sur ta prochaine déclaration, même si le compte est vide."
@@ -543,11 +543,11 @@ script:[
 "Un conseil de méthode pour finir. <strong>Note l'opération le jour même, dans un seul fichier.</strong> C'est la même discipline que pour le budget, et elle échoue pour les mêmes raisons quand on remet à plus tard : au bout de 6 mois, plus personne ne se souvient pourquoi il a fait une opération."
 ],
 quiz:[
-{q:"Pourquoi noter les frais de chaque opération ?",opts:["Pour comparer les plateformes","Parce qu'ils réduisent le gain imposé","C'est une obligation comptable","Pour calculer le rendement"],correct:1,
+{q:"Pourquoi noter les frais de chaque opération ?",opts:["Parce qu'ils réduisent le gain imposé","Parce que la loi l'oblige pour chaque achat","Pour calculer son rendement exact","Pour comparer les plateformes"],correct:0,
 explain:"Ne pas les noter, c'est payer de l'impôt sur de l'argent qu'on n'a jamais gagné."},
-{q:"Pourquoi télécharger tes historiques chaque année ?",opts:["Pour gagner du temps","Parce qu'ils peuvent disparaître si une plateforme ferme","Les impôts le demandent","Pour changer de logiciel"],correct:1,
+{q:"Pourquoi télécharger tes historiques chaque année ?",opts:["Parce qu'ils deviennent payants après un an","Parce que les impôts demandent de les joindre à la déclaration chaque année","Parce qu'ils peuvent disparaître si une plateforme ferme","Pour pouvoir changer de logiciel"],correct:2,
 explain:"Sans preuve du prix d'achat, tu peux être imposé sur la totalité du montant vendu."},
-{q:"Quand faut-il noter une opération ?",opts:["En fin d'année","Le jour même, dans un seul fichier","Au moment de la déclaration","Seulement pour les ventes"],correct:1,
+{q:"Quand faut-il noter une opération ?",opts:["En fin d'année, toutes d'un coup","Le jour même, dans un seul fichier","Au moment de remplir la déclaration","Seulement pour les ventes"],correct:1,
 explain:"Au bout de 6 mois, plus personne ne se souvient pourquoi il a fait une opération. C'est la même discipline que le budget."}
 ],
 action:"Crée ce soir un fichier avec 6 colonnes : date, type, montant en euros, quantité, plateforme, frais. Remplis-le avec tes opérations passées si tu peux. Si tu n'as encore rien, garde-le prêt : il servira dès la 1re opération."
@@ -564,11 +564,11 @@ script:[
 "La conclusion est celle de toute la formation : <u>une règle écrite et des achats automatiques te protègent justement de ces moments-là.</u> Ils n'empêchent pas le prix de bouger. Ils t'empêchent de décider au pire moment."
 ],
 quiz:[
-{q:"Quand arrive en général un sommet ?",opts:["Après une annonce des autorités","Quand tout le monde en parle, même ceux qui n'y connaissent rien","Au moment d'un halving","Quand les taux montent"],correct:1,
+{q:"Quand arrive en général un sommet ?",opts:["Quand tout le monde en parle, même les non-initiés","Quand les banques centrales commencent à monter leurs taux","Au moment exact d'un halving","Juste après une annonce des autorités"],correct:0,
 explain:"Et le creux arrive quand plus personne n'en parle."},
-{q:"Pourquoi ces cycles ne permettent-ils pas de prédire ?",opts:["Ils sont trop réguliers","Trop peu de cycles, marché qui a changé, et c'est très dur de reconnaître une période quand on la vit","Les chiffres sont faux","Ils ne concernent que Bitcoin"],correct:1,
+{q:"Pourquoi ces cycles ne permettent-ils pas de prédire ?",opts:["Parce qu'ils ne concernent que Bitcoin et pas les autres","Trop peu de cycles, un marché qui a changé, et on les voit mal sur le moment","Parce que les chiffres publiés par les plateformes sont faux","Parce qu'ils sont trop réguliers pour en tirer quoi que ce soit"],correct:1,
 explain:"Reconnaître une période après coup est facile. La reconnaître en direct ne l'est pas du tout."},
-{q:"Qu'apporte vraiment le fait de connaître ces cycles ?",opts:["Savoir acheter au plus bas","Être préparé dans sa tête aux baisses","Gagner plus","Être protégé des arnaques"],correct:1,
+{q:"Qu'apporte vraiment le fait de connaître ces cycles ?",opts:["Être préparé dans sa tête aux baisses","Savoir acheter au plus bas","Être protégé des arnaques en ligne","Gagner plus que les autres"],correct:0,
 explain:"Si tu sais qu'une baisse de 70 % est déjà arrivée, tu ne vivras pas la prochaine comme une catastrophe jamais vue."}
 ],
 action:"Cherche l'historique des grandes baisses de ce marché et note pour chacune de combien le prix a baissé et combien de temps ça a duré. Range ces chiffres avec ta règle écrite : c'est eux que tu reliras le jour où ça recommencera."
@@ -586,11 +586,11 @@ script:[
 "<u>Tu as terminé le parcours principal. Ce qui compte maintenant, ce n'est plus ce que tu sais, c'est ce que tu as coché dans ton carnet de route.</u>"
 ],
 quiz:[
-{q:"Qu'a vraiment prouvé Bitcoin ?",opts:["Qu'il remplacera les monnaies","Qu'un registre partagé peut fonctionner sans chef","Que la rareté crée la valeur","Que la finance décentralisée est fiable"],correct:1,
+{q:"Qu'a vraiment prouvé Bitcoin ?",opts:["Qu'il remplacera un jour les monnaies des États","Que la rareté suffit à créer de la valeur","Que la finance sans banque est fiable","Qu'un registre partagé peut fonctionner sans chef"],correct:3,
 explain:"C'est une vraie réussite technique, qui n'a rien à voir avec le prix."},
-{q:"Quelle règle appliquer avant tout achat ?",opts:["Attendre une baisse","Ne mettre qu'une somme dont la perte ne changerait pas ta vie","Répartir sur 10 projets","Investir au moins 1 000 €"],correct:1,
+{q:"Quelle règle appliquer avant tout achat ?",opts:["Répartir sur au moins 10 projets","Investir au moins 1 000 € pour que ça vaille le coup","N'y mettre qu'une somme dont la perte ne changerait pas ta vie","Attendre une forte baisse pour entrer"],correct:2,
 explain:"C'est ce qui fait la différence entre un investisseur et un joueur, et c'est vrai pour tout placement instable."},
-{q:"Que t'apporte cette formation ?",opts:["Un conseil d'achat","Savoir juger seul ce qu'on te proposera","Un gain attendu","Une liste de projets"],correct:1,
+{q:"Que t'apporte cette formation ?",opts:["Le bon moment pour acheter","Un gain attendu sur 5 ans","Savoir juger seul ce qu'on te proposera","Une liste de cryptos sûres à acheter dans les prochaines années"],correct:2,
 explain:"Dans un secteur où presque tout cherche à te vendre quelque chose, savoir poser les bonnes questions vaut plus qu'un conseil."}
 ],
 action:"Ouvre ton carnet de route et regarde le chemin fait depuis la 1re leçon. Puis choisis la seule action que tu n'as pas encore faite et qui te semble la plus utile aujourd'hui. Le parcours est fini, la méthode commence maintenant."
@@ -810,6 +810,16 @@ function goTo(n){
   window.scrollTo(0,0);
 }
 
+function ordreMelange(n){
+  const ordre = [];
+  for(let i=0;i<n;i++){ ordre.push(i); }
+  for(let i=n-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    const t = ordre[i]; ordre[i] = ordre[j]; ordre[j] = t;
+  }
+  return ordre;
+}
+
 function render(){
   renderSidebar();
   const l = LESSONS[current-1];
@@ -821,10 +831,14 @@ function render(){
   let quizHtml = '';
   l.quiz.forEach(function(q, qi){
     let optsHtml = '';
-    q.opts.forEach(function(opt, oi){
+    /* Les propositions sont mélangées à chaque affichage : la lettre de la
+       bonne réponse change d'une visite à l'autre. L'identifiant garde
+       l'index d'origine, donc la correction suit la bonne proposition. */
+    ordreMelange(q.opts.length).forEach(function(oi, rang){
+      const opt = q.opts[oi];
       const preAnswered = done && oi === q.correct;
       optsHtml += '<div class="quiz-opt ' + (preAnswered?'correct disabled':'') + '" id="q' + qi + 'o' + oi + '" onclick="answerQuiz(' + qi + ',' + oi + ',' + q.correct + ')">' +
-        '<span class="quiz-letter">' + String.fromCharCode(65+oi) + '</span><span class="quiz-opt-text">' + opt + '</span></div>';
+        '<span class="quiz-letter">' + String.fromCharCode(65+rang) + '</span><span class="quiz-opt-text">' + opt + '</span></div>';
     });
     quizHtml += '<div class="quiz-card"><div class="quiz-q">Question ' + (qi+1) + '. ' + q.q + '</div>' + optsHtml +
       '<div class="quiz-explain ' + (done?'show':'') + '" id="exp' + qi + '"><strong>Explication : </strong>' + q.explain + '</div></div>';
